@@ -1,0 +1,10 @@
+{
+    "assistant_name": "AI Chat Assistant",
+    "status": "success",
+    "message": "Your application is working correctly.",
+    "features": [
+        "Conversation Management",
+        "Structured Responses",
+        "Error Handling"
+    ]
+}
